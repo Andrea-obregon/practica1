@@ -1,0 +1,26 @@
+h2{
+    background-color: lightgreen;
+    font-family: 'Courier New', Courier, monospace ;
+}
+nav{
+    background-color: lightblue;
+    padding: 10px;
+}
+header{
+    background-color: lightgray;
+    padding: 10px;
+}
+aside{
+    background-color: lightyellow;
+    padding: 10px;
+}
+.parrafo{
+    color: red;
+    font-size: 16px;
+    line-height: 1.5;
+}
+#demo{
+    color: green;
+    font-size: 18px;
+    line-height: 1.5;
+}
